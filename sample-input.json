@@ -1,0 +1,120 @@
+{
+    "template1": [
+        {
+            "ianStyleNo": "12345-ABC-001",
+            "itemDescription": "Sample Product Description",
+            "fobWeek": "WK 12",
+            "sampleDeliveryDate": "2026-03-15",
+            "sampleType": "pp",
+            "colour": "Navy Blue",
+            "size": "M",
+            "orderNo": "ORD-2026-001",
+            "country": "Germany",
+            "cartonNo": "CTN-001"
+        },
+        {
+            "ianStyleNo": "12345-ABC-002",
+            "itemDescription": "Another Product Item",
+            "fobWeek": "WK 14",
+            "sampleDeliveryDate": "2026-04-01",
+            "sampleType": "reference",
+            "colour": "Red",
+            "size": "L",
+            "orderNo": "ORD-2026-002",
+            "country": "France",
+            "cartonNo": "CTN-002"
+        },
+        {
+            "ianStyleNo": "12345-ABC-003",
+            "itemDescription": "Third Product Sample",
+            "fobWeek": "WK 16",
+            "sampleDeliveryDate": "2026-04-15",
+            "sampleType": "sizeset",
+            "colour": "Black",
+            "size": "S",
+            "orderNo": "ORD-2026-003",
+            "country": "Italy",
+            "cartonNo": "CTN-003"
+        },
+        {
+            "ianStyleNo": "12345-ABC-004",
+            "itemDescription": "Fourth Sample Item",
+            "fobWeek": "WK 18",
+            "sampleDeliveryDate": "2026-05-01",
+            "sampleType": "photo",
+            "colour": "White",
+            "size": "XL",
+            "orderNo": "ORD-2026-004",
+            "country": "Spain",
+            "cartonNo": "CTN-004"
+        }
+    ],
+    "template2": [
+        {
+            "manufacturer": "Manufacturer Co. Ltd",
+            "ian": "IAN-123456",
+            "batch": "BATCH-2026-001",
+            "ianDop": "DOP-789",
+            "ianKl": "KL-456",
+            "ianUsa": "USA-123",
+            "theme": "Spring Collection 2026",
+            "date": "2026-03-01",
+            "buyer": "John Smith",
+            "weight": "250g",
+            "styleTotal": "12",
+            "style": "Style A",
+            "quality": "Premium",
+            "itemDescription": "High-quality sample item"
+        },
+        {
+            "manufacturer": "Another Manufacturer",
+            "ian": "IAN-789012",
+            "batch": "BATCH-2026-002",
+            "ianDop": "DOP-456",
+            "ianKl": "KL-789",
+            "ianUsa": "USA-456",
+            "theme": "Summer Collection 2026",
+            "date": "2026-04-01",
+            "buyer": "Jane Doe",
+            "weight": "300g",
+            "styleTotal": "8",
+            "style": "Style B",
+            "quality": "Standard",
+            "itemDescription": "Standard quality item"
+        }
+    ],
+    "template3": [
+        {
+            "supplier": "Supplier Corp.",
+            "ian": "IAN-111222",
+            "batch": "BATCH-2026-003",
+            "ianDop": "DOP-333",
+            "ianKl": "KL-444",
+            "ianUsa": "USA-555",
+            "theme": "Autumn Collection 2026",
+            "date": "2026-09-01",
+            "buyer": "Mike Johnson",
+            "weight": "200g",
+            "stylesTotal": "15",
+            "styleColour": "Pattern A - Blue",
+            "quality": "Premium Plus",
+            "itemDescription": "Premium quality textile"
+        },
+        {
+            "supplier": "Global Suppliers Inc.",
+            "ian": "IAN-333444",
+            "batch": "BATCH-2026-004",
+            "ianDop": "DOP-666",
+            "ianKl": "KL-777",
+            "ianUsa": "USA-888",
+            "theme": "Winter Collection 2026",
+            "date": "2026-11-01",
+            "buyer": "Sarah Wilson",
+            "weight": "350g",
+            "stylesTotal": "20",
+            "styleColour": "Pattern B - Red",
+            "quality": "Economy",
+            "itemDescription": "Economy range item"
+        }
+    ]
+}

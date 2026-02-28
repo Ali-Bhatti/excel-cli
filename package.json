@@ -1,0 +1,32 @@
+{
+  "name": "excel-cli",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "bin": {
+    "excel-cli": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "npx tsx src/index.ts",
+    "dev": "npx tsx src/index.ts",
+    "template1": "npx tsx src/index.ts template1",
+    "template2": "npx tsx src/index.ts template2",
+    "template3": "npx tsx src/index.ts template3",
+    "generate-all": "npx tsx src/index.ts generate-all",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^25.3.2",
+    "exceljs": "^4.4.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "commander": "^14.0.3"
+  }
+}
